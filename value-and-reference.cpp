@@ -22,7 +22,6 @@ int main()
 
     byReference(a);
     cout << "After byReference: " << a << endl; // 100 (changed)
-    cout << "Anas" << endl; // Just to show that the program continues after the function calls
 
     return 0;
 }
